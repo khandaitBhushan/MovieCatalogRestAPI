@@ -1,0 +1,26 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Logs
+*.log
+
+# IDE specific
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.class
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Spring specific
+application.properties
+application.yml
